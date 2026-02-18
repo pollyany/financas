@@ -44,7 +44,7 @@ export default function Home(){
 
     return () => isActive = false;
 
-  }, [isFocused])
+  }, [dateMovements, isFocused])
 
   return(
     <Background>
